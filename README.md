@@ -27,6 +27,14 @@ Zennの `order=liked_count` も指定なしと完全に同じ結果を返す。
 
 ---
 
+### 🌐 [WEB EVOLUTION](https://web-evolution-pink.vercel.app)
+1989年のWebの提案から2026年、そして未来まで、Web技術の進化を**7つのチャプター**でたどる体験型サイト。
+スクロールで年代が進むにつれて、サイト自体も白い素朴な文書から3D空間へ変わっていく。
+1991年風のブラウザ、Ajaxの前後比較、SPAの比較、3Dの技術ノードなど**7つのデモ**を操作できる。Claude Code で開発し、ChatGPT Codex がレビューと修正を担当。
+`Next.js` `TypeScript` `React Three Fiber` `GSAP` `Tailwind CSS`
+
+---
+
 ### 🎨 [IRO ATLAS](https://iro-atlas-woad.vercel.app)
 日本の伝統色からモダンなニュアンスカラーまで、**84色の色見本**と**6色構成の配色120種類**（10ジャンル）を集めた色見本サービス。
 ジャンル内を一巡するまで重複しないシャッフルや、ランダムに1色を引く「色のくじ」で色に出会える。
