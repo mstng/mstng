@@ -284,7 +284,7 @@ GIGAZINE(2007)が紹介していた Éric Lévénez の約2500言語の系統図
 
 ### 🦁 [がおがお](https://gaogao-chi.vercel.app) — [repo](https://github.com/mstng/gaogao)
 2〜3歳向けの知育PWA。ライオン「がお」と、ことば・かず・いろ・おと であそぶ。  
-まだ文字が読めない娘のために、絵と音声だけで指1本で遊べるように作った。  
+まだ文字が読めない息子のために、絵と音声だけで指1本で遊べるように作った。  
 `Next.js` `TypeScript` `Zustand` `PWA` `Web Speech`
 
 ---
