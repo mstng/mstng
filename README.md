@@ -27,6 +27,13 @@ Zennの `order=liked_count` も指定なしと完全に同じ結果を返す。
 
 ---
 
+### 🚉 [駅の歩き方](https://tokyo-station-guide-kohl.vercel.app)
+東京・新宿・池袋・渋谷の**4駅**を、地上の街並みと構内の断面模型で見比べながら、乗り換えの道順をたどれるガイド。
+街並みは国土地理院の航空写真に OpenStreetMap の建物を立体で重ねたもの。手順を選ぶと模型の上にその地点が出る。ChatGPT で制作したビルド不要の静的サイト。（[ソース](https://github.com/mstng/tokyo-station-guide)）
+`HTML` `CSS` `JavaScript` `Canvas`
+
+---
+
 ### 🌐 [WEB EVOLUTION](https://web-evolution-pink.vercel.app)
 1989年のWebの提案から2026年、そして未来まで、Web技術の進化を**7つのチャプター**でたどる体験型サイト。
 スクロールで年代が進むにつれて、サイト自体も白い素朴な文書から3D空間へ変わっていく。
