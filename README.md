@@ -7,6 +7,13 @@ Building tools with AI. Learning in public.
 
 ## 🚀 Projects
 
+### 📷 [フォトめくり](https://apps.apple.com/jp/app/id6852841068) — [紹介サイト](https://mstng-apps.vercel.app/)
+iPhoneに眠っている写真を、ランダムにめくって見返すiPhoneアプリ。App Storeで無料公開した、初めてのネイティブアプリ。
+気づけば写真は10万枚を超えていて、昨日の写真はすぐ見られるのに、何年も前の何気ない一日は撮ったことさえ忘れている。そんな一枚に偶然出会うためのアプリ。「次へ」の長押しでパラパラめくり、指を離すと止まる。行きすぎたら「前へ」で戻れる。スクリーンショットの除外、好きな間隔での自動再生（置けばフォトフレーム）、アプリ内のお気に入りつき。紹介サイト（個人開発ブランド MSTNG Apps）では、サンプル写真で体験版を試せる。
+`Swift` `SwiftUI` `PhotoKit`
+
+---
+
 ### 📚 [技術記事の殿堂の書庫](https://qiita-hall-of-fame.vercel.app) — [Zenn版](https://zenn-hall-of-fame.vercel.app)
 QiitaとZennの人気記事**16,000件**（Qiita 6,136 / Zenn 10,000）を、いいね順に検索・絞り込みできる書庫。
 読んだ記事にチェックを付けられるので、積読の管理にも使える。
